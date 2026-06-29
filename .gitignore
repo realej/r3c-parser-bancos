@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Source bank statements and generated workbooks should stay local.
+*.pdf
+*.xlsx
+*.xls
+*.csv
